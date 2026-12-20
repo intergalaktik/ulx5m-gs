@@ -1108,6 +1108,55 @@
 					(justify left top)
 				)
 			)
+			(symbol "74LVC1G04GM,115_0_1"
+				(polyline
+					(pts
+						(xy 8.89 -2.54) (xy 12.7 -2.54) (xy 12.7 -4.064) (xy 14.478 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 14.478 -2.286) (xy 14.478 -5.588) (xy 17.272 -4.064) (xy 14.478 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 17.526 -4.064)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 17.78 -4.064) (xy 19.304 -4.064) (xy 19.304 -5.08) (xy 23.368 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
 			(symbol "74LVC1G04GM,115_1_1"
 				(rectangle
 					(start 5.08 2.54)
@@ -1354,6 +1403,20 @@
 					(justify left top)
 				)
 			)
+			(symbol "74LVC2G00HK3-7_0_1"
+				(polyline
+					(pts
+						(xy 14.2212 -4.4268) (xy 14.224 -5.842) (xy 9.144 -5.842) (xy 9.144 -5.08) (xy 8.636 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
 			(symbol "74LVC2G00HK3-7_1_1"
 				(rectangle
 					(start 5.08 2.54)
@@ -1364,6 +1427,562 @@
 					)
 					(fill
 						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.636 0) (xy 11.684 0) (xy 11.684 -1.0361)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.636 -2.54) (xy 9.1684 -2.54) (xy 9.1684 -0.6355) (xy 10.4686 -0.6355) (xy 10.4686 -1.0361)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 12.374 -2.6058)
+					(mid 11.104 -3.8702)
+					(end 9.834 -2.6058)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 11.104 -4.2033)
+					(radius 0.2816)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 11.104 -4.4849) (xy 11.104 -5.08) (xy 16.764 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.374 -2.6058) (xy 12.374 -1.0361) (xy 9.834 -1.0361) (xy 9.834 -2.6058)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 15.494 -2.54)
+					(mid 14.224 -3.8044)
+					(end 12.954 -2.54)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 14.224 -4.1375)
+					(radius 0.2816)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 15.494 -2.54) (xy 15.494 -0.9703) (xy 12.954 -0.9703) (xy 12.954 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 16.764 0) (xy 13.654 0) (xy 13.654 -0.9703)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 16.764 -2.54) (xy 16.164 -2.54) (xy 16.164 -0.5697) (xy 14.864 -0.5697) (xy 14.864 -0.9703)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "1B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "2Y"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name "2A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -2.54 180)
+					(length 5.08)
+					(name "2B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -5.08 180)
+					(length 5.08)
+					(name "1Y"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -7.62 180)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "74LVC2G00HK3-7_1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "IC"
+				(at 21.59 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "74LVC2G00HK3-7"
+				(at 21.59 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "74LVC2G00HK37"
+				(at 21.59 -94.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com//assets/Datasheets/74LVC2G00.pdf"
+				(at 21.59 -194.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "NAND Gate IC 2 Channel X2-DFN1410-8 Logic Gates Logic LVC 2 Gate 1.95mm x 1.0mm x 0.4mm. 0.5 mm lead pitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "0.35"
+				(at 21.59 -394.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" "621-74LVC2G00HK3-7"
+				(at 21.59 -494.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/74LVC2G00HK3-7?qs=b%252B2mHxW%2Fy4VUCdXIdoS1CQ%3D%3D"
+				(at 21.59 -594.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "Diodes Incorporated"
+				(at 21.59 -694.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "74LVC2G00HK3-7"
+				(at 21.59 -794.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "74LVC2G00HK3-7_1_0_1"
+				(polyline
+					(pts
+						(xy 14.2212 -4.4268) (xy 14.224 -5.842) (xy 9.144 -5.842) (xy 9.144 -5.08) (xy 8.636 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "74LVC2G00HK3-7_1_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 20.32 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.636 0) (xy 11.684 0) (xy 11.684 -1.0361)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.636 -2.54) (xy 9.1684 -2.54) (xy 9.1684 -0.6355) (xy 10.4686 -0.6355) (xy 10.4686 -1.0361)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 12.374 -2.6058)
+					(mid 11.104 -3.8702)
+					(end 9.834 -2.6058)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 11.104 -4.2033)
+					(radius 0.2816)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 11.104 -4.4849) (xy 11.104 -5.08) (xy 16.764 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.374 -2.6058) (xy 12.374 -1.0361) (xy 9.834 -1.0361) (xy 9.834 -2.6058)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 15.494 -2.54)
+					(mid 14.224 -3.8044)
+					(end 12.954 -2.54)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 14.224 -4.1375)
+					(radius 0.2816)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 15.494 -2.54) (xy 15.494 -0.9703) (xy 12.954 -0.9703) (xy 12.954 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 16.764 0) (xy 13.654 0) (xy 13.654 -0.9703)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 16.764 -2.54) (xy 16.164 -2.54) (xy 16.164 -0.5697) (xy 14.864 -0.5697) (xy 14.864 -0.9703)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(pin passive line
@@ -20203,7 +20822,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1bccde1a-d608-4aab-a61b-0119683b7910")
 		(property "Reference" "U6"
 			(at 46.99 124.46 0)
@@ -20225,7 +20843,7 @@
 				)
 			)
 		)
-		(property "Footprint" "74LVC1G04GM,115:PESD3V3L5UF115"
+		(property "Footprint" "PESD3V3L5UF115"
 			(at 59.69 227 0)
 			(hide yes)
 			(show_name no)
@@ -20272,8 +20890,8 @@
 				(justify left top)
 			)
 		)
-		(property "MPN" "74LVC1G04GM,115"
-			(at 30.48 132.08 0)
+		(property "Height" "0.5"
+			(at 59.69 527 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20281,10 +20899,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(property "Mouser" "https://hr.mouser.com/ProductDetail/Nexperia/74LVC1G04GM115?qs=me8TqzrmIYXvgrQ5OHD1Cw%3D%3D"
-			(at 30.48 132.08 0)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Nexperia/74LVC1G04GM115?qs=me8TqzrmIYXvgrQ5OHD1Cw%3D%3D"
+			(at 59.69 727 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20292,10 +20911,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(property "LCSC" "74LVC1G04GM,115"
-			(at 30.48 132.08 0)
+		(property "Manufacturer_Name" "Nexperia"
+			(at 59.69 827 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20303,6 +20923,19 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "74LVC1G04GM,115"
+			(at 59.69 927 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
 			)
 		)
 		(pin "4"
@@ -24079,6 +24712,7 @@
 		)
 	)
 	(symbol
+		(lib_name "74LVC2G00HK3-7_1")
 		(lib_id "74LVC2G00HK3-7:74LVC2G00HK3-7")
 		(at 67.31 137.16 0)
 		(unit 1)
@@ -24088,7 +24722,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "982c6166-e948-4739-bc5e-dcd66a34d2a6")
 		(property "Reference" "U7"
 			(at 80.01 129.54 0)
@@ -24110,7 +24743,7 @@
 				)
 			)
 		)
-		(property "Footprint" "74LVC2G00HK3-7:74LVC2G00HK37"
+		(property "Footprint" "74LVC2G00HK37"
 			(at 88.9 232.08 0)
 			(hide yes)
 			(show_name no)
@@ -24157,8 +24790,8 @@
 				(justify left top)
 			)
 		)
-		(property "MPN" "74LVC2G00HK3-7"
-			(at 67.31 137.16 0)
+		(property "Height" "0.35"
+			(at 88.9 532.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24166,10 +24799,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(property "Mouser" "https://hr.mouser.com/ProductDetail/Diodes-Incorporated/74LVC2G00HK3-7?qs=b%252B2mHxW%2Fy4VUCdXIdoS1CQ%3D%3D"
-			(at 67.31 137.16 0)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/74LVC2G00HK3-7?qs=b%252B2mHxW%2Fy4VUCdXIdoS1CQ%3D%3D"
+			(at 88.9 732.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24177,10 +24811,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(property "LCSC" "C842631"
-			(at 67.31 137.16 0)
+		(property "Manufacturer_Name" "Diodes Incorporated"
+			(at 88.9 832.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24188,6 +24823,19 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "74LVC2G00HK3-7"
+			(at 88.9 932.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
 			)
 		)
 		(pin "6"
@@ -26737,7 +27385,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f84b2cf9-3d60-43df-8362-5fe675ed4c32")
 		(property "Reference" "U8"
 			(at 46.99 160.02 0)
@@ -26759,7 +27406,7 @@
 				)
 			)
 		)
-		(property "Footprint" "74LVC2G00HK3-7:74LVC2G00HK37"
+		(property "Footprint" "74LVC2G00HK37"
 			(at 55.88 262.56 0)
 			(hide yes)
 			(show_name no)
@@ -26806,8 +27453,8 @@
 				(justify left top)
 			)
 		)
-		(property "MPN" "74LVC2G00HK3-7"
-			(at 34.29 167.64 0)
+		(property "Height" "0.35"
+			(at 55.88 562.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26815,10 +27462,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(property "Mouser" "https://hr.mouser.com/ProductDetail/Diodes-Incorporated/74LVC2G00HK3-7?qs=b%252B2mHxW%2Fy4VUCdXIdoS1CQ%3D%3D"
-			(at 34.29 167.64 0)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/74LVC2G00HK3-7?qs=b%252B2mHxW%2Fy4VUCdXIdoS1CQ%3D%3D"
+			(at 55.88 762.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26826,10 +27474,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(property "LCSC" "C842631"
-			(at 34.29 167.64 0)
+		(property "Manufacturer_Name" "Diodes Incorporated"
+			(at 55.88 862.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26837,6 +27486,19 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "74LVC2G00HK3-7"
+			(at 55.88 962.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
 			)
 		)
 		(pin "6"
